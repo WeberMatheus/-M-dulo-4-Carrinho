@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exemplo de módulo · Mercadinho do Bairro</title>
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/componentes/layout.css">
+</head>
+<body>
+  <div id="app-header"></div>
+  <main class="container page">
+    <h1>Exemplo de módulo</h1>
+    <p class="text-muted">Copie este padrão: carregar da API, tratar os 3 estados (carregando, vazio, erro) e usar os componentes do design system.</p>
+    <p><button class="btn btn-outline" id="btn-eu" type="button">Quem sou eu? (rota protegida)</button></p>
+    <section id="lista" aria-live="polite"></section>
+  </main>
+  <div id="app-footer"></div>
+  <script type="module">
+    import { mountLayout } from '/componentes/layout.js';
+    mountLayout();
+    import('/exemplo/exemplo.js');
+  </script>
+</body>
+</html>

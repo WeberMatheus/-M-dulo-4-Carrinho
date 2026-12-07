@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Início · Mercadinho do Bairro</title>
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/componentes/layout.css">
+</head>
+<body>
+  <div id="app-header"></div>
+  <main class="container page">
+    <section class="hero">
+      <h1>O que o seu bairro tem de bom, em um só lugar.</h1>
+      <p>Compre pão quentinho, frutas fresquinhas e artesanato direto de quem faz, a poucos quarteirões de você.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="/catalogo/">Ver produtos</a>
+        <a class="btn btn-outline" href="/auth/cadastro.html">Vender no Mercadinho</a>
+      </div>
+    </section>
+    <p class="text-muted">Módulo 8: aqui entram as categorias, os produtos em destaque (<code>GET /api/featured</code>) e o "como funciona".</p>
+  </main>
+  <div id="app-footer"></div>
+  <script type="module">
+    import { mountLayout } from '/componentes/layout.js';
+    mountLayout();
+  </script>
+</body>
+</html>
