@@ -1,6 +1,6 @@
 # [Módulo 4] Carrinho
 
-**Responsável:** @(usuário-do-github)  
+**Responsável:** @WeberMatheus  
 **Branch:** `feature/modulo-4-carrinho`  
 **Dificuldade:** ⭐⭐⭐  
 **Depende de:** 1 (login) · 3 (botão adicionar)

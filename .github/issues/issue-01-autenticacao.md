@@ -1,6 +1,6 @@
 # [Módulo 1] Autenticação
 
-**Responsável:** @(usuário-do-github)  
+**Responsável:** @TalkyK  
 **Branch:** `feature/modulo-1-autenticacao`  
 **Dificuldade:** ⭐⭐⭐  
 **Depende de:** Núcleo (nenhuma)

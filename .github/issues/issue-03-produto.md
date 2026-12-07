@@ -1,6 +1,6 @@
 # [Módulo 3] Página do produto
 
-**Responsável:** @(usuário-do-github)  
+**Responsável:** @99pedro19  
 **Branch:** `feature/modulo-3-produto`  
 **Dificuldade:** ⭐⭐  
 **Depende de:** 2 (link do card) · 7 (avaliações, só leitura) · 4 (botão adicionar)
