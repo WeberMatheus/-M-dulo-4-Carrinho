@@ -1,6 +1,6 @@
 # [Módulo 2] Catálogo
 
-**Responsável:** @(usuário-do-github)  
+**Responsável:** @GD-Finn  
 **Branch:** `feature/modulo-2-catalogo`  
 **Dificuldade:** ⭐⭐  
 **Depende de:** Núcleo (nenhuma)

@@ -62,7 +62,7 @@ Comente aqui **antes** de mudar, marque os módulos afetados e espere o ok do in
 **Label:** `modulo-1`
 
 ````markdown
-**Responsável:** @(usuário-do-github)  
+**Responsável:** @TalkyK  
 **Branch:** `feature/modulo-1-autenticacao`  
 **Dificuldade:** ⭐⭐⭐  
 **Depende de:** Núcleo (nenhuma)
@@ -132,7 +132,7 @@ Você não depende de ninguém. Os módulos 4, 5, 6 e 7 dependem de você: **ent
 **Label:** `modulo-2`
 
 ````markdown
-**Responsável:** @(usuário-do-github)  
+**Responsável:** @GD-Finn  
 **Branch:** `feature/modulo-2-catalogo`  
 **Dificuldade:** ⭐⭐  
 **Depende de:** Núcleo (nenhuma)
@@ -196,7 +196,7 @@ Sem dependências. O seed já tem 14 produtos em 6 categorias.
 **Label:** `modulo-3`
 
 ````markdown
-**Responsável:** @(usuário-do-github)  
+**Responsável:** @99pedro19  
 **Branch:** `feature/modulo-3-produto`  
 **Dificuldade:** ⭐⭐  
 **Depende de:** 2 (link do card) · 7 (avaliações, só leitura) · 4 (botão adicionar)
@@ -260,7 +260,7 @@ Enquanto o Módulo 4 não existe, crie `public/produto/mock.js` simulando o `POS
 **Label:** `modulo-4`
 
 ````markdown
-**Responsável:** @(usuário-do-github)  
+**Responsável:** @WeberMatheus  
 **Branch:** `feature/modulo-4-carrinho`  
 **Dificuldade:** ⭐⭐⭐  
 **Depende de:** 1 (login) · 3 (botão adicionar)
@@ -327,7 +327,7 @@ Até o login (Módulo 1) ficar pronto, teste com um token gerado do usuário do 
 **Label:** `modulo-5`
 
 ````markdown
-**Responsável:** @(usuário-do-github)  
+**Responsável:** @eduardafagundes25  
 **Branch:** `feature/modulo-5-pedidos`  
 **Dificuldade:** ⭐⭐⭐⭐  
 **Depende de:** 1 (login) · 4 (carrinho)
@@ -395,7 +395,7 @@ Precisa do carrinho (Módulo 4). Enquanto ele não estiver mergeado, insira linh
 **Label:** `modulo-6`
 
 ````markdown
-**Responsável:** @(usuário-do-github)  
+**Responsável:** @mateussilvafarias67-ui  
 **Branch:** `feature/modulo-6-lojista`  
 **Dificuldade:** ⭐⭐⭐⭐  
 **Depende de:** 1 (login) · 5 (pedidos)
@@ -466,7 +466,7 @@ Os produtos você tira do seed (`rita@exemplo.com` / `123456` é lojista). Os pe
 **Label:** `modulo-7`
 
 ````markdown
-**Responsável:** @(usuário-do-github)  
+**Responsável:** @maxpowernet  
 **Branch:** `feature/modulo-7-avaliacoes`  
 **Dificuldade:** ⭐⭐  
 **Depende de:** 1 (login) · 3 (onde os componentes serão usados)
@@ -536,7 +536,7 @@ O seed já tem 6 avaliações e 3 favoritos para testar a leitura desde o primei
 **Label:** `modulo-8`
 
 ````markdown
-**Responsável:** @(usuário-do-github)  
+**Responsável:** @viniciusalvez14carvalho-collab  
 **Branch:** `feature/modulo-8-home`  
 **Dificuldade:** ⭐⭐  
 **Depende de:** Núcleo (nenhuma)

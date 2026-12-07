@@ -1,6 +1,6 @@
 # [Módulo 8] Home e navegação
 
-**Responsável:** @(usuário-do-github)  
+**Responsável:** @viniciusalvez14carvalho-collab  
 **Branch:** `feature/modulo-8-home`  
 **Dificuldade:** ⭐⭐  
 **Depende de:** Núcleo (nenhuma)

@@ -1,6 +1,6 @@
 # [Módulo 7] Avaliações e favoritos
 
-**Responsável:** @(usuário-do-github)  
+**Responsável:** @maxpowernet  
 **Branch:** `feature/modulo-7-avaliacoes`  
 **Dificuldade:** ⭐⭐  
 **Depende de:** 1 (login) · 3 (onde os componentes serão usados)

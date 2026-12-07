@@ -1,6 +1,6 @@
 # [Módulo 5] Checkout e pedidos
 
-**Responsável:** @(usuário-do-github)  
+**Responsável:** @eduardafagundes25  
 **Branch:** `feature/modulo-5-pedidos`  
 **Dificuldade:** ⭐⭐⭐⭐  
 **Depende de:** 1 (login) · 4 (carrinho)

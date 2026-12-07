@@ -1,6 +1,6 @@
 # [Módulo 6] Painel do lojista
 
-**Responsável:** @(usuário-do-github)  
+**Responsável:** @mateussilvafarias67-ui  
 **Branch:** `feature/modulo-6-lojista`  
 **Dificuldade:** ⭐⭐⭐⭐  
 **Depende de:** 1 (login) · 5 (pedidos)
