@@ -1,7 +1,57 @@
 # 🧺 Mercadinho do Bairro
 
-Marketplace local onde pequenos comerciantes do bairro cadastram produtos e moradores fazem pedidos.
+> O que o seu bairro tem de bom, em um só lugar.
+
+Marketplace local onde **pequenos comerciantes do bairro** cadastram produtos e **moradores** fazem pedidos, sem depender de grandes plataformas.
 Projeto colaborativo do curso de Desenvolvimento Web: **8 módulos, 8 alunos, 1 plataforma**.
+
+![Mercadinho do Bairro: catálogo de produtos com header, cards e carrinho](docs/img/exemplo.png)
+
+<p align="center">
+  <img src="docs/img/home.png" alt="Página inicial do Mercadinho do Bairro" width="720">
+</p>
+
+> 📸 As imagens mostram o esqueleto inicial, com o módulo de exemplo carregando produtos do banco. À medida que os módulos forem entregues, os prints serão atualizados.
+
+## Sobre o projeto
+**O problema:** pequenos comerciantes não têm presença online e perdem vendas; moradores não sabem o que há disponível perto de casa; os grandes marketplaces cobram taxas altas.
+
+**A solução:** uma plataforma simples em que o lojista gerencia produtos e pedidos, e o cliente encontra, avalia e compra produtos do bairro pelo celular.
+
+**Para quem:**
+- **Dona Rita, lojista:** quer cadastrar produtos rápido, controlar estoque e ver os pedidos do dia.
+- **Marcos, morador:** quer encomendar produtos do bairro pelo celular, ver avaliações e repetir pedidos.
+
+**Fluxo principal**
+```
+Visitante → Home → Catálogo → Produto → Carrinho → (Login) → Checkout → Pedido confirmado
+Lojista   → Login → Painel → Cadastrar/editar produtos → Ver pedidos recebidos
+```
+
+**Fora do escopo (v1):** pagamento real (o checkout é simulado), frete e rastreamento, chat, app mobile nativo e painel administrativo.
+
+## Tecnologias
+| Camada | Tecnologia |
+|---|---|
+| Backend | Node.js + Express |
+| Banco de dados | SQLite (`better-sqlite3`), um arquivo só |
+| Autenticação | JWT + `bcryptjs` |
+| Frontend | HTML, CSS e JavaScript (ES Modules), sem build |
+| Estilo | Design system próprio (`tokens.css`, `base.css`, `components.css`) |
+
+## Os 8 módulos
+| # | Módulo | O que entrega | Status |
+|---|---|---|---|
+| 1 | Autenticação | Cadastro, login, logout e perfil | ⬜ A fazer |
+| 2 | Catálogo | Listar, buscar e filtrar produtos | ⬜ A fazer |
+| 3 | Página do produto | Detalhes, estoque e botão adicionar | ⬜ A fazer |
+| 4 | Carrinho | Itens, quantidades e total | ⬜ A fazer |
+| 5 | Checkout e pedidos | Endereço, pagamento simulado e histórico | ⬜ A fazer |
+| 6 | Painel do lojista | Produtos e pedidos recebidos | ⬜ A fazer |
+| 7 | Avaliações e favoritos | Notas, comentários e favoritos | ⬜ A fazer |
+| 8 | Home e navegação | Home, categorias e destaques | ⬜ A fazer |
+
+Detalhes, responsáveis e dependências estão no [`MODULES.md`](MODULES.md).
 
 ## Comece por aqui
 1. Leia o [`PRD.md`](PRD.md) para entender o produto.
@@ -14,8 +64,8 @@ Projeto colaborativo do curso de Desenvolvimento Web: **8 módulos, 8 alunos, 1 
 Requisitos: **Node.js 22 ou mais novo** e **Git**.
 
 ```bash
-git clone <url-do-repositorio>
-cd mercadinho-do-bairro
+git clone https://github.com/maxpowernet/mercadinho_do_bairro.git
+cd mercadinho_do_bairro
 cp .env.example .env     # no PowerShell: Copy-Item .env.example .env
 npm install
 npm run seed             # cria o banco com dados de exemplo
